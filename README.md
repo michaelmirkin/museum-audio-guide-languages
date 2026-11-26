@@ -15,7 +15,7 @@ museum's own website and dated.
 |---|---|
 | `museum` | English name |
 | `city`, `country` | City; ISO 3166-1 alpha-2 country code |
-| `audio_guide_languages` | ISO 639-1 codes the official guide is fully available in (`yue` = Cantonese), space-separated |
+| `audio_guide_languages` | Language codes the official guide is fully available in (ISO 639; `yue` = Cantonese, `nl-sgn` = Dutch Sign Language), space-separated |
 | `partial_languages` | Languages offered for only part of the guide |
 | `price` | Price as published by the museum (empty = not stated) |
 | `format` | `device` (rented handset), `phone` (visitor's own phone / app / web), `device-or-phone` |
