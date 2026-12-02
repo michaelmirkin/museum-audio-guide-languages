@@ -34,6 +34,11 @@ An empty `audio_guide_languages` with no partial languages means the museum's si
 
 en 67, it 54, fr 50, de 47, es 47, zh 31, ja 24, ru 24, ko 20, pt 16, nl 11, uk 11, el 7, pl 6, ar 5
 
+Leaving out each museum's own language (a third of the rows are Italian museums), the share of official guides that
+offer each language outside its home countries: Italian 72% (outside Italy and the Vatican), French 72%, Spanish 69%,
+German 66% (outside Germany and Austria). Every museum here that has an official guide offers English; the 7 with no
+English are the 7 with no official guide at all.
+
 ## Visitor guides
 
 Each row of the CSV links to a visitor guide with the wider context (photo rules, label languages, booking). By city:
