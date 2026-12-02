@@ -34,6 +34,26 @@ An empty `audio_guide_languages` with no partial languages means the museum's si
 
 en 67, it 54, fr 50, de 47, es 47, zh 31, ja 24, ru 24, ko 20, pt 14, nl 11, uk 11, el 7, pl 6, ar 5
 
+## Visitor guides
+
+Each row of the CSV links to a visitor guide with the wider context (photo rules, label languages, booking). By city:
+
+- **Amsterdam**: [Amsterdam museums](https://talesof.app/museums/guides/amsterdam-museums) (Anne Frank House, Het Scheepvaartmuseum, Our Lord in the Attic, Rembrandt House Museum, Stedelijk Museum, Van Gogh Museum); [Rijksmuseum](https://talesof.app/museums/guides/rijksmuseum)
+- **Athens**: [Athens museums](https://talesof.app/museums/guides/athens-museums) (Acropolis (archaeological site), Ancient Agora, Hadrian's Library, Roman Agora, Temple of Olympian Zeus); [Acropolis Museum](https://talesof.app/museums/guides/acropolis-museum); [National Archaeological Museum](https://talesof.app/museums/guides/national-archaeological-museum-athens)
+- **Budapest**: [Budapest History Museum – Castle Museum](https://talesof.app/museums/guides/budapest-castle-museum); [Hungarian National Gallery](https://talesof.app/museums/guides/hungarian-national-gallery); [Hungarian National Museum](https://talesof.app/museums/guides/hungarian-national-museum); [Museum of Ethnography, Budapest](https://talesof.app/museums/guides/museum-of-ethnography-budapest); [Museum of Fine Arts, Budapest](https://talesof.app/museums/guides/museum-of-fine-arts-budapest)
+- **Florence**: [Florence museums](https://talesof.app/museums/guides/florence-museums) (Basilica di Santa Croce, Boboli Gardens, Medici Chapels, Museo dell'Opera del Duomo, Palazzo Pitti, Palazzo Vecchio); [Galleria dell'Accademia](https://talesof.app/museums/guides/galleria-accademia); [Uffizi Galleries](https://talesof.app/museums/guides/uffizi)
+- **Jakarta**: [National Museum of Indonesia](https://talesof.app/museums/guides/national-museum-of-indonesia)
+- **London**: [British Museum](https://talesof.app/museums/guides/british-museum); [National Gallery](https://talesof.app/museums/guides/national-gallery-london); [Natural History Museum](https://talesof.app/museums/guides/natural-history-museum-london)
+- **Madrid**: [Museo Nacional Thyssen-Bornemisza](https://talesof.app/museums/guides/museo-thyssen-bornemisza); [Museo Reina Sofía](https://talesof.app/museums/guides/reina-sofia)
+- **New York**: [New York museums](https://talesof.app/museums/guides/new-york-museums) (9/11 Memorial & Museum, Guggenheim Museum, Neue Galerie, Whitney Museum of American Art); [The Metropolitan Museum of Art](https://talesof.app/museums/guides/met)
+- **Paris**: [Paris museums](https://talesof.app/museums/guides/paris-museums) (Musée Jacquemart-André, Musée Rodin, Musée de l'Armée, Musée de l'Orangerie, Musée du quai Branly – Jacques Chirac, Musée national Picasso-Paris); [Louvre Museum](https://talesof.app/museums/guides/louvre); [Musée d'Orsay](https://talesof.app/museums/guides/orsay)
+- **Rome**: [Rome museums](https://talesof.app/museums/guides/rome-museums) (Ara Pacis, Colosseum, Roman Forum and Palatine, MAXXI, Palazzo Doria Pamphilj, Pantheon, Villa Farnesina); [Capitoline Museums](https://talesof.app/museums/guides/musei-capitolini); [Galleria Borghese](https://talesof.app/museums/guides/galleria-borghese)
+- **Tokyo**: [Tokyo museums](https://talesof.app/museums/guides/tokyo-museums) (National Museum of Nature and Science); [Tokyo National Museum](https://talesof.app/museums/guides/tokyo-national-museum)
+- **Turin**: [Turin museums](https://talesof.app/museums/guides/turin-museums) (Mole Antonelliana: Museo Nazionale del Cinema, Musei Reali, Reggia di Venaria); [Museo Egizio](https://talesof.app/museums/guides/museo-egizio)
+- **Vatican City**: [Vatican Museums](https://talesof.app/museums/guides/vatican)
+- **Venice**: [Venice museums](https://talesof.app/museums/guides/venice-museums) (Ca' Rezzonico, Museo Correr, Peggy Guggenheim Collection); [Doge's Palace](https://talesof.app/museums/guides/doges-palace); [Gallerie dell'Accademia](https://talesof.app/museums/guides/gallerie-accademia-venezia)
+- **Vienna**: [Vienna museums](https://talesof.app/museums/guides/vienna-museums) (Albertina, Leopold Museum, MAK, Schönbrunn Palace, Sisi Museum and Imperial Apartments (Hofburg), Wien Museum (Karlsplatz)); [Belvedere](https://talesof.app/museums/guides/belvedere); [Kunsthistorisches Museum](https://talesof.app/museums/guides/kunsthistorisches-museum)
+
 ## Caveats
 
 Museums change their guides without notice. Before relying on a row, open `official_source`. Corrections
