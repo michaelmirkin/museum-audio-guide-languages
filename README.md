@@ -5,7 +5,7 @@ Which languages does each major museum's **official** audio guide speak? This da
 museum's own website and dated.
 
 - File: [`audio-guide-languages.csv`](audio-guide-languages.csv) (UTF-8, comma-separated)
-- Checked between 2026-10-14 and 2026-12-02
+- Checked between 2026-10-14 and 2026-12-03
 - Licence: [CC BY 4.0](LICENSE). Credit: **Tales of Museums**, https://talesof.app/museums/guides/audio-guide-languages
 - Readable table with notes, and visitor guides per museum: https://talesof.app/museums/guides/audio-guide-languages
 
